@@ -5,6 +5,8 @@
 //  Created by Andri on 09/04/26.
 //
 
+// App now uses XIB-based UI setup, not Storyboard.
+
 import UIKit
 import CoreData
 
@@ -12,9 +14,10 @@ import CoreData
 class AppDelegate: UIResponder, UIApplicationDelegate {
 
 
-
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool {
         // Override point for customization after application launch.
+        // All UI setup is handled in SceneDelegate for XIB-based initialization.
+        // No other changes needed unless you plan to manually set up window in AppDelegate (not typical for multi-scene apps).
         return true
     }
 

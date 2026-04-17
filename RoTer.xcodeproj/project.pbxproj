@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		A5E2A2592F8CEBF60081E90E /* RxCocoa in Frameworks */ = {isa = PBXBuildFile; productRef = A5E2A2582F8CEBF60081E90E /* RxCocoa */; };
+		A5E2A25B2F8CEBF60081E90E /* RxRelay in Frameworks */ = {isa = PBXBuildFile; productRef = A5E2A25A2F8CEBF60081E90E /* RxRelay */; };
+		A5E2A25D2F8CEBF60081E90E /* RxSwift in Frameworks */ = {isa = PBXBuildFile; productRef = A5E2A25C2F8CEBF60081E90E /* RxSwift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		A502842A2F880FCF00B1E6D5 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -21,12 +27,33 @@
 			remoteGlobalIDString = A502840F2F880FCE00B1E6D5;
 			remoteInfo = RoTer;
 		};
+		A5F861A62F8E4F7000670C6B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A50284082F880FCE00B1E6D5 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A502840F2F880FCE00B1E6D5;
+			remoteInfo = RoTer;
+		};
 /* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A5E2A23F2F8CE8050081E90E /* Embed Frameworks */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 10;
+			files = (
+			);
+			name = "Embed Frameworks";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
 		A50284102F880FCE00B1E6D5 /* RoTer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RoTer.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		A50284292F880FCF00B1E6D5 /* RoTerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoTerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		A50284332F880FCF00B1E6D5 /* RoTerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoTerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		A5F861A22F8E4F6F00670C6B /* RoTerTestss.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoTerTestss.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -65,6 +92,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				A5E2A25B2F8CEBF60081E90E /* RxRelay in Frameworks */,
+				A5E2A2592F8CEBF60081E90E /* RxCocoa in Frameworks */,
+				A5E2A25D2F8CEBF60081E90E /* RxSwift in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -82,6 +112,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A5F8619F2F8E4F6F00670C6B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
@@ -91,6 +128,7 @@
 				A50284122F880FCE00B1E6D5 /* RoTer */,
 				A502842C2F880FCF00B1E6D5 /* RoTerTests */,
 				A50284362F880FCF00B1E6D5 /* RoTerUITests */,
+				A5E2A2252F8CE8050081E90E /* Frameworks */,
 				A50284112F880FCE00B1E6D5 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -101,8 +139,16 @@
 				A50284102F880FCE00B1E6D5 /* RoTer.app */,
 				A50284292F880FCF00B1E6D5 /* RoTerTests.xctest */,
 				A50284332F880FCF00B1E6D5 /* RoTerUITests.xctest */,
+				A5F861A22F8E4F6F00670C6B /* RoTerTestss.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		A5E2A2252F8CE8050081E90E /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -115,6 +161,7 @@
 				A502840C2F880FCE00B1E6D5 /* Sources */,
 				A502840D2F880FCE00B1E6D5 /* Frameworks */,
 				A502840E2F880FCE00B1E6D5 /* Resources */,
+				A5E2A23F2F8CE8050081E90E /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
@@ -125,6 +172,9 @@
 			);
 			name = RoTer;
 			packageProductDependencies = (
+				A5E2A2582F8CEBF60081E90E /* RxCocoa */,
+				A5E2A25A2F8CEBF60081E90E /* RxRelay */,
+				A5E2A25C2F8CEBF60081E90E /* RxSwift */,
 			);
 			productName = RoTer;
 			productReference = A50284102F880FCE00B1E6D5 /* RoTer.app */;
@@ -176,6 +226,26 @@
 			productReference = A50284332F880FCF00B1E6D5 /* RoTerUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		A5F861A12F8E4F6F00670C6B /* RoTerTestss */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A5F861A82F8E4F7000670C6B /* Build configuration list for PBXNativeTarget "RoTerTestss" */;
+			buildPhases = (
+				A5F8619E2F8E4F6F00670C6B /* Sources */,
+				A5F8619F2F8E4F6F00670C6B /* Frameworks */,
+				A5F861A02F8E4F6F00670C6B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A5F861A72F8E4F7000670C6B /* PBXTargetDependency */,
+			);
+			name = RoTerTestss;
+			packageProductDependencies = (
+			);
+			productName = RoTerTestss;
+			productReference = A5F861A22F8E4F6F00670C6B /* RoTerTestss.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -197,6 +267,10 @@
 						CreatedOnToolsVersion = 26.2;
 						TestTargetID = A502840F2F880FCE00B1E6D5;
 					};
+					A5F861A12F8E4F6F00670C6B = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = A502840F2F880FCE00B1E6D5;
+					};
 				};
 			};
 			buildConfigurationList = A502840B2F880FCE00B1E6D5 /* Build configuration list for PBXProject "RoTer" */;
@@ -208,6 +282,9 @@
 			);
 			mainGroup = A50284072F880FCE00B1E6D5;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				A5E2A2552F8CEBF60081E90E /* XCRemoteSwiftPackageReference "RxSwift" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = A50284112F880FCE00B1E6D5 /* Products */;
 			projectDirPath = "";
@@ -216,6 +293,7 @@
 				A502840F2F880FCE00B1E6D5 /* RoTer */,
 				A50284282F880FCF00B1E6D5 /* RoTerTests */,
 				A50284322F880FCF00B1E6D5 /* RoTerUITests */,
+				A5F861A12F8E4F6F00670C6B /* RoTerTestss */,
 			);
 		};
 /* End PBXProject section */
@@ -236,6 +314,13 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 		A50284312F880FCF00B1E6D5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A5F861A02F8E4F6F00670C6B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -266,6 +351,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		A5F8619E2F8E4F6F00670C6B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
@@ -278,6 +370,11 @@
 			isa = PBXTargetDependency;
 			target = A502840F2F880FCE00B1E6D5 /* RoTer */;
 			targetProxy = A50284342F880FCF00B1E6D5 /* PBXContainerItemProxy */;
+		};
+		A5F861A72F8E4F7000670C6B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A502840F2F880FCE00B1E6D5 /* RoTer */;
+			targetProxy = A5F861A62F8E4F7000670C6B /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -294,7 +391,6 @@
 				INFOPLIST_FILE = RoTer/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -326,7 +422,6 @@
 				INFOPLIST_FILE = RoTer/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -551,6 +646,48 @@
 			};
 			name = Release;
 		};
+		A5F861A92F8E4F7000670C6B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RX3369J48R;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = andriMobileDev.RoTerTestss;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RoTer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RoTer";
+			};
+			name = Debug;
+		};
+		A5F861AA2F8E4F7000670C6B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = RX3369J48R;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = andriMobileDev.RoTerTestss;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/RoTer.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/RoTer";
+			};
+			name = Release;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -590,7 +727,45 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		A5F861A82F8E4F7000670C6B /* Build configuration list for PBXNativeTarget "RoTerTestss" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A5F861A92F8E4F7000670C6B /* Debug */,
+				A5F861AA2F8E4F7000670C6B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		A5E2A2552F8CEBF60081E90E /* XCRemoteSwiftPackageReference "RxSwift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/ReactiveX/RxSwift.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 6.10.2;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		A5E2A2582F8CEBF60081E90E /* RxCocoa */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5E2A2552F8CEBF60081E90E /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxCocoa;
+		};
+		A5E2A25A2F8CEBF60081E90E /* RxRelay */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5E2A2552F8CEBF60081E90E /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxRelay;
+		};
+		A5E2A25C2F8CEBF60081E90E /* RxSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = A5E2A2552F8CEBF60081E90E /* XCRemoteSwiftPackageReference "RxSwift" */;
+			productName = RxSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = A50284082F880FCE00B1E6D5 /* Project object */;
 }
