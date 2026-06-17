@@ -12,13 +12,20 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
 
     var window: UIWindow?
 
-
-    func scene(_ scene: UIScene, willConnectTo session: UISceneSession, options connectionOptions: UIScene.ConnectionOptions) {
+    func scene(_ scene: UIScene,
+               willConnectTo session: UISceneSession,
+               options connectionOptions: UIScene.ConnectionOptions) {
+        
         guard let windowScene = (scene as? UIWindowScene) else { return }
-        window = UIWindow(windowScene: windowScene)
+        
+        let window = UIWindow(windowScene: windowScene)
+        let navigationController = UINavigationController()
+                navigationController.setNavigationBarHidden(true, animated: false)
+        
         // Set HomeViewController as the new app entry point
-        window?.rootViewController = HomeViewController(nibName: "HomeViewController", bundle: nil)
-        window?.makeKeyAndVisible()
+        window.rootViewController = HomeViewController(nibName: "HomeViewController", bundle: nil)
+        window.makeKeyAndVisible()
+        self.window = window
     }
 
     func sceneDidDisconnect(_ scene: UIScene) {
